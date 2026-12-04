@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.jpg" alt="Ephemeral Messaging REST API" width="100%" />
+</p>
+
 # Ephemeral Messaging REST API
 
 [![CI](https://github.com/deadheadtn/POC_storytel/actions/workflows/ci.yml/badge.svg)](https://github.com/deadheadtn/POC_storytel/actions/workflows/ci.yml)
